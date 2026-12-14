@@ -3,6 +3,11 @@
 :root {
   --background: #f4f4f5;
   --foreground: #171717;
+  --focus: #0284c7;
+}
+
+@theme inline {
+  --color-focus: var(--focus);
 }
 
 body {
